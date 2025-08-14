@@ -6,15 +6,15 @@ import SalesSummary from '@/components/organisms/SalesSummary';
 import SalesChart from '@/components/organisms/SalesChart';
 import ChartSelector from '@/components/molecules/ChartSelector';
 import FilterInput from '@/components/molecules/FilterInput';
-import { mockSalesData, getAllSalesData } from '@/data/mockData';
-import { ChartType, SalesData, YearlySales } from '@/types/sales';
+import { mockSalesData } from '@/data/mockData';
+import { ChartType, SalesData } from '@/types/sales';
 
 export default function Dashboard() {
   const [selectedYear, setSelectedYear] = useState<number>(2024);
   const [selectedChart, setSelectedChart] = useState<ChartType>({ type: 'bar', label: 'Bar Chart' });
   const [threshold, setThreshold] = useState<string>('');
   const [filteredData, setFilteredData] = useState<SalesData[]>([]);
-  const [yearlyData, setYearlyData] = useState<YearlySales[]>(mockSalesData);
+  const yearlyData = mockSalesData;
 
   useEffect(() => {
     const currentYearData = yearlyData.find(data => data.year === selectedYear);

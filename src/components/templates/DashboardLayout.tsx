@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import { BarChart3, Home, Settings } from 'lucide-react';
 
 interface DashboardLayoutProps {
@@ -17,18 +18,18 @@ const DashboardLayout: React.FC<DashboardLayoutProps> = ({ children }) => {
               <h1 className="text-xl font-semibold text-gray-900">Sales Dashboard</h1>
             </div>
             <nav className="flex space-x-4">
-              <a href="/" className="flex items-center text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">
+              <Link href="/" className="flex items-center text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">
                 <Home className="h-4 w-4 mr-1" />
                 Home
-              </a>
-              <a href="/dashboard" className="flex items-center text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">
+              </Link>
+              <Link href="/dashboard" className="flex items-center text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">
                 <BarChart3 className="h-4 w-4 mr-1" />
                 Dashboard
-              </a>
-              <a href="#" className="flex items-center text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">
+              </Link>
+              <Link href="#" className="flex items-center text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">
                 <Settings className="h-4 w-4 mr-1" />
                 Settings
-              </a>
+              </Link>
             </nav>
           </div>
         </div>
